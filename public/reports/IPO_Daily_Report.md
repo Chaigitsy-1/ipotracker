@@ -1,11 +1,11 @@
 # Indian IPO Market Analysis Report
-**Report Generated On:** 5/12/2026, 9:14:58 am | **Analyst Feed:** Automated Screener
+**Report Generated On:** 6/12/2026, 8:54:04 am | **Analyst Feed:** Automated Screener
 
 ## Market Indicators & Summary
 - **Total Closed IPOs Screened:** 401
 - **Hype Deflations Detected (Case 1):** 6
-- **Sleeper Breakouts Detected (Case 2):** 43
-- **52-Week High Breakouts (Case 3):** 2
+- **Sleeper Breakouts Detected (Case 2):** 37
+- **52-Week High Breakouts (Case 3):** 3
 
 ---
 
@@ -59,14 +59,6 @@
 ## 🚀 Case 2: Sleeper Breakout Alerts (Top 5 Listings)
 *These stocks listed with weak gains (<= 10%) but are currently surging on high trading volume. This indicates sudden institutional accumulation (FII/DII buying) or turnaround catalyst triggers.*
 
-### 📈 Amir Chand Jagdish Kumar (Exports) Limited (AEROPLANE)
-- **Issue Price:** ₹200 | **Listing Price:** ₹200 (+0% Listing Gain)
-- **Current Price:** **₹258** | **Peak Price:** ₹258.05
-- **Surge Performance:** 1W: **`+6.03%`** | 1M: **`+18.38%`**
-- **Volume Breakout:** **6.7x** (Today's Vol: 4,766,763)
-- **Key News Triggers Detected:**
-  - Consistent Breakout: Hitting consecutive new highs over the last 3 sessions on volume
-
 ### 📈 Anlon Healthcare Limited (AHCL)
 - **Issue Price:** ₹9 | **Listing Price:** ₹9.2 (+0% Listing Gain)
 - **Current Price:** **₹28.04** | **Peak Price:** ₹36.39
@@ -83,23 +75,31 @@
 - **Key News Triggers Detected:**
   - Volume breakout & price action suggests heavy institutional accumulation
 
+### 📈 Amir Chand Jagdish Kumar (Exports) Limited (AEROPLANE)
+- **Issue Price:** ₹200 | **Listing Price:** ₹200 (+0% Listing Gain)
+- **Current Price:** **₹258** | **Peak Price:** ₹258.05
+- **Surge Performance:** 1W: **`+6.03%`** | 1M: **`+18.38%`**
+- **Volume Breakout:** **6.7x** (Today's Vol: 4,766,763)
+- **Key News Triggers Detected:**
+  - Consistent Breakout: Hitting consecutive new highs over the last 3 sessions on volume
+
+### 📈 Anthem Biosciences Limited (ANTHEM)
+- **Issue Price:** ₹723 | **Listing Price:** ₹723.05 (+0% Listing Gain)
+- **Current Price:** **₹1037** | **Peak Price:** ₹1042.4
+- **Surge Performance:** 1W: **`+5.37%`** | 1M: **`+21.36%`**
+- **Volume Breakout:** **0.98x** (Today's Vol: 521,970)
+- **Key News Triggers Detected:**
+  - Volume breakout & price action suggests heavy institutional accumulation
+
 ### 📈 Amanta Healthcare Limited (AMANTA)
 - **Issue Price:** ₹146 | **Listing Price:** ₹145.98 (+0% Listing Gain)
 - **Current Price:** **₹211.48** | **Peak Price:** ₹239.08
-- **Surge Performance:** 1W: **`-1.71%`** | 1M: **`+29.5%`**
+- **Surge Performance:** 1W: **`+1.35%`** | 1M: **`+22.61%`**
 - **Volume Breakout:** **0.26x** (Today's Vol: 89,890)
 - **Key News Triggers Detected:**
   - Volume breakout & price action suggests heavy institutional accumulation
 
-### 📈 Ambalal Sarabhai Enterprises Limited (AMBALALSA)
-- **Issue Price:** ₹32 | **Listing Price:** ₹32 (+0% Listing Gain)
-- **Current Price:** **₹42.5** | **Peak Price:** ₹48.27
-- **Surge Performance:** 1W: **`+13.58%`** | 1M: **`+20.29%`**
-- **Volume Breakout:** **3.07x** (Today's Vol: 320,692)
-- **Key News Triggers Detected:**
-  - Volume breakout & price action suggests heavy institutional accumulation
-
-*...and 38 more Sleeper Breakout alerts. View them in the Market Screener tab.*
+*...and 32 more Sleeper Breakout alerts. View them in the Market Screener tab.*
 
 ---
 
@@ -115,8 +115,15 @@
 
 ### ⚡ Nirlon Limited (NIRLON)
 - **52W High:** ₹649.8 | **Current Price:** **₹640.05** (**-1.5%** vs. 52W High)
-- **Performance:** 1W: `+0.07%` | 1M: `-1.1%` | 3M: `-1.13%`
+- **Performance:** 1W: `-0.1%` | 1M: `+0.79%` | 3M: `-1.45%`
 - **Volume Spike:** **1.3x** (Today's Vol: 5,278)
+- **Key News Triggers Detected:**
+  - Consistent Breakout: Hitting consecutive new highs over the last 3 sessions on volume
+
+### ⚡ Raghav Productivity Enhancers Limited (RPEL)
+- **52W High:** ₹2058.8 | **Current Price:** **₹2049.7** (**-0.4%** vs. 52W High)
+- **Performance:** 1W: `+7.67%` | 1M: `+17.99%` | 3M: `+18.68%`
+- **Volume Spike:** **1.46x** (Today's Vol: 191,545)
 - **Key News Triggers Detected:**
   - Breakout alert: Trading near or at 52-Week High on high volume
 
