@@ -1,11 +1,11 @@
 # Indian IPO Market Analysis Report
-**Report Generated On:** 12/12/2026, 5:26:03 pm | **Analyst Feed:** Automated Screener
+**Report Generated On:** 13/12/2026, 3:14:16 pm | **Analyst Feed:** Automated Screener
 
 ## Market Indicators & Summary
-- **Total Closed IPOs Screened:** 402
+- **Total Closed IPOs Screened:** 380
 - **Hype Deflations Detected (Case 1):** 7
-- **Sleeper Breakouts Detected (Case 2):** 20
-- **52-Week High Breakouts (Case 3):** 8
+- **Sleeper Breakouts Detected (Case 2):** 22
+- **52-Week High Breakouts (Case 3):** 7
 
 ---
 
@@ -28,19 +28,19 @@
 - **Key News Triggers Detected:**
   - Volume breakout & price action suggests heavy institutional accumulation
 
-### 📉 Niva Bupa Health Insurance (NIVABUPA)
-- **Issue Price:** ₹74 | **Listing Price:** ₹93.15 (+25.88% Listing Gain)
-- **Current Price:** **₹72.5** (*Drawdown: **-21.5%** from peak*)
-- **Performance:** 1W: `-0.48%` | 1M: `-5.78%` | 3M: `-9.99%`
-- **Volume Spike:** 0.32x (Today's Vol: 314,822)
-- **Key News Triggers Detected:**
-  - Volume breakout & price action suggests heavy institutional accumulation
-
 ### 📉 NTPC Green Energy (NTPCGREEN)
 - **Issue Price:** ₹108 | **Listing Price:** ₹152.51 (+41.21% Listing Gain)
 - **Current Price:** **₹81.35** (*Drawdown: **-45.3%** from peak*)
 - **Performance:** 1W: `+0.46%` | 1M: `-2.57%` | 3M: `-8.02%`
 - **Volume Spike:** 1.01x (Today's Vol: 1,451,708)
+- **Key News Triggers Detected:**
+  - Volume breakout & price action suggests heavy institutional accumulation
+
+### 📉 Niva Bupa Health Insurance (NIVABUPA)
+- **Issue Price:** ₹74 | **Listing Price:** ₹93.15 (+25.88% Listing Gain)
+- **Current Price:** **₹72.5** (*Drawdown: **-21.5%** from peak*)
+- **Performance:** 1W: `-0.48%` | 1M: `-5.78%` | 3M: `-9.99%`
+- **Volume Spike:** 0.32x (Today's Vol: 314,822)
 - **Key News Triggers Detected:**
   - Volume breakout & price action suggests heavy institutional accumulation
 
@@ -75,19 +75,19 @@
 - **Key News Triggers Detected:**
   - Volume breakout & price action suggests heavy institutional accumulation
 
-### 📈 Arisinfra Solutions Limited (ARIS)
-- **Issue Price:** ₹205 | **Listing Price:** ₹205 (+0% Listing Gain)
-- **Current Price:** **₹204.2** | **Peak Price:** ₹205.95
-- **Surge Performance:** 1W: **`+0.96%`** | 1M: **`+41.51%`**
-- **Volume Breakout:** **0.43x** (Today's Vol: 1,360,319)
-- **Key News Triggers Detected:**
-  - Volume breakout & price action suggests heavy institutional accumulation
-
 ### 📈 Arfin India Limited (ARFIN)
 - **Issue Price:** ₹42 | **Listing Price:** ₹41.9 (+0% Listing Gain)
 - **Current Price:** **₹119.9** | **Peak Price:** ₹118.83
 - **Surge Performance:** 1W: **`+5.34%`** | 1M: **`+27.17%`**
 - **Volume Breakout:** **1.09x** (Today's Vol: 2,301,874)
+- **Key News Triggers Detected:**
+  - Volume breakout & price action suggests heavy institutional accumulation
+
+### 📈 Arisinfra Solutions Limited (ARIS)
+- **Issue Price:** ₹205 | **Listing Price:** ₹205 (+0% Listing Gain)
+- **Current Price:** **₹204.2** | **Peak Price:** ₹205.95
+- **Surge Performance:** 1W: **`+0.96%`** | 1M: **`+41.51%`**
+- **Volume Breakout:** **0.43x** (Today's Vol: 1,360,319)
 - **Key News Triggers Detected:**
   - Volume breakout & price action suggests heavy institutional accumulation
 
@@ -99,7 +99,7 @@
 - **Key News Triggers Detected:**
   - Consistent Breakout: Hitting consecutive new highs over the last 3 sessions on volume
 
-*...and 15 more Sleeper Breakout alerts. View them in the Market Screener tab.*
+*...and 17 more Sleeper Breakout alerts. View them in the Market Screener tab.*
 
 ---
 
@@ -120,13 +120,6 @@
 - **Key News Triggers Detected:**
   - Breakout alert: Trading near or at 52-Week High on high volume
 
-### ⚡ Investment & Precision Castings Limited (INVPRECQ)
-- **52W High:** ₹1612.1 | **Current Price:** **₹1552** (**-3.7%** vs. 52W High)
-- **Performance:** 1W: `+12.32%` | 1M: `+13.76%` | 3M: `+17.14%`
-- **Volume Spike:** **5.04x** (Today's Vol: 33,948)
-- **Key News Triggers Detected:**
-  - Consistent Breakout: Hitting consecutive new highs over the last 3 sessions on volume
-
 ### ⚡ Kovai Medical Center & Hospital Limited (KOVAI)
 - **52W High:** ₹7281.5 | **Current Price:** **₹7295** (**+0.2%** vs. 52W High)
 - **Performance:** 1W: `+8.15%` | 1M: `+19.02%` | 3M: `+19.45%`
@@ -141,7 +134,14 @@
 - **Key News Triggers Detected:**
   - Breakout alert: Trading near or at 52-Week High on high volume
 
-*...and 3 more 52-Week High Breakout alerts. View them in the Market Screener tab.*
+### ⚡ Sanathan Textiles Limited (SANATHAN)
+- **52W High:** ₹613.55 | **Current Price:** **₹609** (**-0.7%** vs. 52W High)
+- **Performance:** 1W: `+8.4%` | 1M: `+3.5%` | 3M: `+29.44%`
+- **Volume Spike:** **1.76x** (Today's Vol: 236,396)
+- **Key News Triggers Detected:**
+  - Breakout alert: Trading near or at 52-Week High on high volume
+
+*...and 2 more 52-Week High Breakout alerts. View them in the Market Screener tab.*
 
 ---
 
