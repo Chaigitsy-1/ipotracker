@@ -1,8 +1,8 @@
 # Indian IPO Market Analysis Report
-**Report Generated On:** 20/12/2026, 6:48:48 am | **Analyst Feed:** Automated Screener
+**Report Generated On:** 21/12/2026, 6:59:32 am | **Analyst Feed:** Automated Screener
 
 ## Market Indicators & Summary
-- **Total Closed IPOs Screened:** 404
+- **Total Closed IPOs Screened:** 407
 - **Hype Deflations Detected (Case 1):** 6
 - **Sleeper Breakouts Detected (Case 2):** 39
 - **52-Week High Breakouts (Case 3):** 6
@@ -20,19 +20,19 @@
 - **Key News Triggers Detected:**
   - Volume breakout & price action suggests heavy institutional accumulation
 
-### 📉 Ola Electric Mobility (OLAELEC)
-- **Issue Price:** ₹76 | **Listing Price:** ₹97.95 (+28.88% Listing Gain)
-- **Current Price:** **₹30.04** (*Drawdown: **-68.8%** from peak*)
-- **Performance:** 1W: `-10.01%` | 1M: `-7.8%` | 3M: `-19.33%`
-- **Volume Spike:** 0.73x (Today's Vol: 90,901,437)
-- **Key News Triggers Detected:**
-  - Volume breakout & price action suggests heavy institutional accumulation
-
 ### 📉 NTPC Green Energy (NTPCGREEN)
 - **Issue Price:** ₹108 | **Listing Price:** ₹139 (+28.7% Listing Gain)
 - **Current Price:** **₹79.05** (*Drawdown: **-41.7%** from peak*)
 - **Performance:** 1W: `-2.65%` | 1M: `-4.04%` | 3M: `-9.75%`
 - **Volume Spike:** 1.53x (Today's Vol: 2,079,993)
+- **Key News Triggers Detected:**
+  - Volume breakout & price action suggests heavy institutional accumulation
+
+### 📉 Ola Electric Mobility (OLAELEC)
+- **Issue Price:** ₹76 | **Listing Price:** ₹97.95 (+28.88% Listing Gain)
+- **Current Price:** **₹30.04** (*Drawdown: **-68.8%** from peak*)
+- **Performance:** 1W: `-10.01%` | 1M: `-7.8%` | 3M: `-19.33%`
+- **Volume Spike:** 0.73x (Today's Vol: 90,901,437)
 - **Key News Triggers Detected:**
   - Volume breakout & price action suggests heavy institutional accumulation
 
