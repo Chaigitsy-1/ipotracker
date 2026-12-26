@@ -1,10 +1,10 @@
 # Indian IPO Market Analysis Report
-**Report Generated On:** 25/12/2026, 8:13:22 am | **Analyst Feed:** Automated Screener
+**Report Generated On:** 26/12/2026, 8:01:53 am | **Analyst Feed:** Automated Screener
 
 ## Market Indicators & Summary
 - **Total Closed IPOs Screened:** 407
 - **Hype Deflations Detected (Case 1):** 7
-- **Sleeper Breakouts Detected (Case 2):** 30
+- **Sleeper Breakouts Detected (Case 2):** 29
 - **52-Week High Breakouts (Case 3):** 4
 
 ---
@@ -61,8 +61,8 @@
 
 ### 📈 Ajax Engineering Limited (AJAXENGG)
 - **Issue Price:** ₹576 | **Listing Price:** ₹576 (+0% Listing Gain)
-- **Current Price:** **₹753.2** | **Peak Price:** ₹748.9
-- **Surge Performance:** 1W: **`+11.49%`** | 1M: **`+21.04%`**
+- **Current Price:** **₹753.2** | **Peak Price:** ₹753.2
+- **Surge Performance:** 1W: **`+15.04%`** | 1M: **`+23.74%`**
 - **Volume Breakout:** **2.38x** (Today's Vol: 513,668)
 - **Key News Triggers Detected:**
   - Consistent Breakout: Hitting consecutive new highs over the last 3 sessions on volume
@@ -70,23 +70,15 @@
 ### 📈 Akums Drugs and Pharmaceuticals Limited (AKUMS)
 - **Issue Price:** ₹598 | **Listing Price:** ₹598 (+0% Listing Gain)
 - **Current Price:** **₹960.8** | **Peak Price:** ₹963.85
-- **Surge Performance:** 1W: **`+8.14%`** | 1M: **`+33.13%`**
+- **Surge Performance:** 1W: **`+4.41%`** | 1M: **`+31.12%`**
 - **Volume Breakout:** **0.67x** (Today's Vol: 312,156)
-- **Key News Triggers Detected:**
-  - Volume breakout & price action suggests heavy institutional accumulation
-
-### 📈 Ather Energy Limited (ATHERENERG)
-- **Issue Price:** ₹328 | **Listing Price:** ₹328 (+0% Listing Gain)
-- **Current Price:** **₹2160.6** | **Peak Price:** ₹2205
-- **Surge Performance:** 1W: **`-0.66%`** | 1M: **`+15.42%`**
-- **Volume Breakout:** **0.47x** (Today's Vol: 753,488)
 - **Key News Triggers Detected:**
   - Volume breakout & price action suggests heavy institutional accumulation
 
 ### 📈 Arfin India Limited (ARFIN)
 - **Issue Price:** ₹42 | **Listing Price:** ₹41.9 (+0% Listing Gain)
 - **Current Price:** **₹116.65** | **Peak Price:** ₹123.78
-- **Surge Performance:** 1W: **`-3.12%`** | 1M: **`+27.75%`**
+- **Surge Performance:** 1W: **`-4.27%`** | 1M: **`+22.88%`**
 - **Volume Breakout:** **0.75x** (Today's Vol: 1,989,329)
 - **Key News Triggers Detected:**
   - Volume breakout & price action suggests heavy institutional accumulation
@@ -99,7 +91,15 @@
 - **Key News Triggers Detected:**
   - Volume breakout & price action suggests heavy institutional accumulation
 
-*...and 25 more Sleeper Breakout alerts. View them in the Market Screener tab.*
+### 📈 Ather Energy Limited (ATHERENERG)
+- **Issue Price:** ₹328 | **Listing Price:** ₹328 (+0% Listing Gain)
+- **Current Price:** **₹2160.6** | **Peak Price:** ₹2205
+- **Surge Performance:** 1W: **`-0.66%`** | 1M: **`+15.42%`**
+- **Volume Breakout:** **0.47x** (Today's Vol: 753,488)
+- **Key News Triggers Detected:**
+  - Volume breakout & price action suggests heavy institutional accumulation
+
+*...and 24 more Sleeper Breakout alerts. View them in the Market Screener tab.*
 
 ---
 
@@ -122,10 +122,10 @@
 
 ### ⚡ Nirlon Limited (NIRLON)
 - **52W High:** ₹649.8 | **Current Price:** **₹639.35** (**-1.6%** vs. 52W High)
-- **Performance:** 1W: `-0.28%` | 1M: `-0.15%` | 3M: `+7.61%`
+- **Performance:** 1W: `-0.23%` | 1M: `-0.11%` | 3M: `+6.32%`
 - **Volume Spike:** **2.1x** (Today's Vol: 11,274)
 - **Key News Triggers Detected:**
-  - Consistent Breakout: Hitting consecutive new highs over the last 3 sessions on volume
+  - Breakout alert: Trading near or at 52-Week High on high volume
 
 ### ⚡ Regaal Resources Limited (REGAAL)
 - **52W High:** ₹105.69 | **Current Price:** **₹105.68** (**-0.0%** vs. 52W High)
