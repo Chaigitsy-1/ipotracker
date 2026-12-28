@@ -1,5 +1,5 @@
 # Indian IPO Market Analysis Report
-**Report Generated On:** 27/12/2026, 7:17:16 am | **Analyst Feed:** Automated Screener
+**Report Generated On:** 28/12/2026, 7:47:26 am | **Analyst Feed:** Automated Screener
 
 ## Market Indicators & Summary
 - **Total Closed IPOs Screened:** 407
@@ -59,14 +59,6 @@
 ## 🚀 Case 2: Sleeper Breakout Alerts (Top 5 Listings)
 *These stocks listed with weak gains (<= 10%) but are currently surging on high trading volume. This indicates sudden institutional accumulation (FII/DII buying) or turnaround catalyst triggers.*
 
-### 📈 Akums Drugs and Pharmaceuticals Limited (AKUMS)
-- **Issue Price:** ₹598 | **Listing Price:** ₹598 (+0% Listing Gain)
-- **Current Price:** **₹953.1** | **Peak Price:** ₹963.85
-- **Surge Performance:** 1W: **`+3.58%`** | 1M: **`+30.07%`**
-- **Volume Breakout:** **0.67x** (Today's Vol: 312,156)
-- **Key News Triggers Detected:**
-  - Volume breakout & price action suggests heavy institutional accumulation
-
 ### 📈 Ajax Engineering Limited (AJAXENGG)
 - **Issue Price:** ₹576 | **Listing Price:** ₹576 (+0% Listing Gain)
 - **Current Price:** **₹753** | **Peak Price:** ₹753.2
@@ -74,6 +66,14 @@
 - **Volume Breakout:** **2.38x** (Today's Vol: 513,672)
 - **Key News Triggers Detected:**
   - Consistent Breakout: Hitting consecutive new highs over the last 3 sessions on volume
+
+### 📈 Akums Drugs and Pharmaceuticals Limited (AKUMS)
+- **Issue Price:** ₹598 | **Listing Price:** ₹598 (+0% Listing Gain)
+- **Current Price:** **₹953.1** | **Peak Price:** ₹963.85
+- **Surge Performance:** 1W: **`+3.58%`** | 1M: **`+30.07%`**
+- **Volume Breakout:** **0.67x** (Today's Vol: 312,156)
+- **Key News Triggers Detected:**
+  - Volume breakout & price action suggests heavy institutional accumulation
 
 ### 📈 Ather Energy Limited (ATHERENERG)
 - **Issue Price:** ₹328 | **Listing Price:** ₹328 (+0% Listing Gain)
