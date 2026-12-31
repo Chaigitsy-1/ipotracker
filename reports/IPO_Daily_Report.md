@@ -1,11 +1,11 @@
 # Indian IPO Market Analysis Report
-**Report Generated On:** 30/12/2026, 8:25:17 am | **Analyst Feed:** Automated Screener
+**Report Generated On:** 31/12/2026, 8:26:36 am | **Analyst Feed:** Automated Screener
 
 ## Market Indicators & Summary
 - **Total Closed IPOs Screened:** 407
 - **Hype Deflations Detected (Case 1):** 6
 - **Sleeper Breakouts Detected (Case 2):** 17
-- **52-Week High Breakouts (Case 3):** 4
+- **52-Week High Breakouts (Case 3):** 6
 
 ---
 
@@ -14,41 +14,41 @@
 
 ### 📉 Bajaj Housing Finance (BAJAJHFL)
 - **Issue Price:** ₹70 | **Listing Price:** ₹126.88 (+81.26% Listing Gain)
-- **Current Price:** **₹78.52** (*Drawdown: **-40.6%** from peak*)
-- **Performance:** 1W: `-0.62%` | 1M: `-1.91%` | 3M: `-5.35%`
-- **Volume Spike:** 0.72x (Today's Vol: 2,000,354)
+- **Current Price:** **₹77.92** (*Drawdown: **-41.1%** from peak*)
+- **Performance:** 1W: `+0.66%` | 1M: `-2.67%` | 3M: `-6.28%`
+- **Volume Spike:** 1.02x (Today's Vol: 2,869,566)
 - **Key News Triggers Detected:**
   - Volume breakout & price action suggests heavy institutional accumulation
 
 ### 📉 NTPC Green Energy (NTPCGREEN)
 - **Issue Price:** ₹108 | **Listing Price:** ₹130.98 (+21.28% Listing Gain)
-- **Current Price:** **₹78.21** (*Drawdown: **-39.1%** from peak*)
-- **Performance:** 1W: `-1.19%` | 1M: `-5.08%` | 3M: `-18.04%`
-- **Volume Spike:** 0.51x (Today's Vol: 596,328)
+- **Current Price:** **₹76.51** (*Drawdown: **-40.4%** from peak*)
+- **Performance:** 1W: `-3.24%` | 1M: `-6.79%` | 3M: `-18.14%`
+- **Volume Spike:** 1.41x (Today's Vol: 1,714,199)
 - **Key News Triggers Detected:**
   - Volume breakout & price action suggests heavy institutional accumulation
 
 ### 📉 Premier Energies (PREMIERENE)
 - **Issue Price:** ₹450 | **Listing Price:** ₹1310.5 (+191.22% Listing Gain)
-- **Current Price:** **₹697.85** (*Drawdown: **-48.4%** from peak*)
-- **Performance:** 1W: `+0.67%` | 1M: `-14%` | 3M: `-22.29%`
-- **Volume Spike:** 0.34x (Today's Vol: 872,033)
+- **Current Price:** **₹692.4** (*Drawdown: **-48.8%** from peak*)
+- **Performance:** 1W: `-0.7%` | 1M: `-17.17%` | 3M: `-22.76%`
+- **Volume Spike:** 0.86x (Today's Vol: 2,267,190)
 - **Key News Triggers Detected:**
   - Volume breakout & price action suggests heavy institutional accumulation
 
 ### 📉 Sagility India Limited (SAGILITY)
 - **Issue Price:** ₹30 | **Listing Price:** ₹55.29 (+84.3% Listing Gain)
-- **Current Price:** **₹40.06** (*Drawdown: **-26.6%** from peak*)
-- **Performance:** 1W: `-7.35%` | 1M: `-14.05%` | 3M: `-10.98%`
-- **Volume Spike:** 1.35x (Today's Vol: 28,587,542)
+- **Current Price:** **₹39.51** (*Drawdown: **-27.6%** from peak*)
+- **Performance:** 1W: `-8.09%` | 1M: `-13.64%` | 3M: `-11.59%`
+- **Volume Spike:** 0.76x (Today's Vol: 16,206,736)
 - **Key News Triggers Detected:**
   - Volume breakout & price action suggests heavy institutional accumulation
 
 ### 📉 Swiggy Limited (SWIGGY)
 - **Issue Price:** ₹390 | **Listing Price:** ₹548 (+40.51% Listing Gain)
-- **Current Price:** **₹207.6** (*Drawdown: **-62.7%** from peak*)
-- **Performance:** 1W: `-2.53%` | 1M: `+15.33%` | 3M: `-22.38%`
-- **Volume Spike:** 0.26x (Today's Vol: 17,264,280)
+- **Current Price:** **₹202.46** (*Drawdown: **-63.6%** from peak*)
+- **Performance:** 1W: `-1.99%` | 1M: `+13.4%` | 3M: `-23.56%`
+- **Volume Spike:** 0.56x (Today's Vol: 36,292,562)
 - **Key News Triggers Detected:**
   - Volume breakout & price action suggests heavy institutional accumulation
 
@@ -59,43 +59,43 @@
 ## 🚀 Case 2: Sleeper Breakout Alerts (Top 5 Listings)
 *These stocks listed with weak gains (<= 10%) but are currently surging on high trading volume. This indicates sudden institutional accumulation (FII/DII buying) or turnaround catalyst triggers.*
 
-### 📈 Akums Drugs and Pharmaceuticals Limited (AKUMS)
-- **Issue Price:** ₹668 | **Listing Price:** ₹668.4 (+0% Listing Gain)
-- **Current Price:** **₹956.9** | **Peak Price:** ₹963.85
-- **Surge Performance:** 1W: **`+2.06%`** | 1M: **`+31.32%`**
-- **Volume Breakout:** **0.82x** (Today's Vol: 388,338)
-- **Key News Triggers Detected:**
-  - Volume breakout & price action suggests heavy institutional accumulation
-
 ### 📈 Ajax Engineering Limited (AJAXENGG)
 - **Issue Price:** ₹576 | **Listing Price:** ₹576 (+0% Listing Gain)
-- **Current Price:** **₹734.35** | **Peak Price:** ₹753.2
-- **Surge Performance:** 1W: **`+13.84%`** | 1M: **`+23.21%`**
-- **Volume Breakout:** **0.58x** (Today's Vol: 131,976)
+- **Current Price:** **₹735.85** | **Peak Price:** ₹753.2
+- **Surge Performance:** 1W: **`+12.85%`** | 1M: **`+23.96%`**
+- **Volume Breakout:** **0.66x** (Today's Vol: 153,434)
 - **Key News Triggers Detected:**
   - Volume breakout & price action suggests heavy institutional accumulation
 
 ### 📈 Ather Energy Limited (ATHERENERG)
 - **Issue Price:** ₹328 | **Listing Price:** ₹328 (+0% Listing Gain)
-- **Current Price:** **₹2160** | **Peak Price:** ₹2205
-- **Surge Performance:** 1W: **`-2.04%`** | 1M: **`+14.38%`**
-- **Volume Breakout:** **0.81x** (Today's Vol: 1,264,327)
+- **Current Price:** **₹2100** | **Peak Price:** ₹2205
+- **Surge Performance:** 1W: **`-2.78%`** | 1M: **`+4.85%`**
+- **Volume Breakout:** **1.12x** (Today's Vol: 1,774,939)
+- **Key News Triggers Detected:**
+  - Volume breakout & price action suggests heavy institutional accumulation
+
+### 📈 Arfin India Limited (ARFIN)
+- **Issue Price:** ₹42 | **Listing Price:** ₹41.9 (+0% Listing Gain)
+- **Current Price:** **₹113.87** | **Peak Price:** ₹123.78
+- **Surge Performance:** 1W: **`-7.84%`** | 1M: **`+22.68%`**
+- **Volume Breakout:** **0.86x** (Today's Vol: 2,423,651)
 - **Key News Triggers Detected:**
   - Volume breakout & price action suggests heavy institutional accumulation
 
 ### 📈 Birla Precision Technologies Limited (BIRLAPREC)
 - **Issue Price:** ₹38 | **Listing Price:** ₹37.67 (+0% Listing Gain)
-- **Current Price:** **₹58.58** | **Peak Price:** ₹61.43
-- **Surge Performance:** 1W: **`+22.22%`** | 1M: **`+14.77%`**
-- **Volume Breakout:** **8.01x** (Today's Vol: 493,734)
+- **Current Price:** **₹56.82** | **Peak Price:** ₹61.43
+- **Surge Performance:** 1W: **`+15.61%`** | 1M: **`+7.13%`**
+- **Volume Breakout:** **2.68x** (Today's Vol: 180,999)
 - **Key News Triggers Detected:**
   - Volume breakout & price action suggests heavy institutional accumulation
 
 ### 📈 Carraro India Limited (CARRARO)
 - **Issue Price:** ₹651 | **Listing Price:** ₹651 (+0% Listing Gain)
-- **Current Price:** **₹628.55** | **Peak Price:** ₹678.4
-- **Surge Performance:** 1W: **`+5.06%`** | 1M: **`+27.57%`**
-- **Volume Breakout:** **0.13x** (Today's Vol: 196,943)
+- **Current Price:** **₹609.6** | **Peak Price:** ₹678.4
+- **Surge Performance:** 1W: **`+1.9%`** | 1M: **`+23.73%`**
+- **Volume Breakout:** **0.05x** (Today's Vol: 68,709)
 - **Key News Triggers Detected:**
   - Volume breakout & price action suggests heavy institutional accumulation
 
@@ -106,33 +106,42 @@
 ## 🔥 Case 3: 52-Week High Breakouts (Top 5 Listings)
 *These stocks are trading within 4% of their 52-Week Highs with high breakout volumes, indicating strong upward momentum.*
 
-### ⚡ Dr. Agarwal's Health Care Limited (AGARWALEYE)
-- **52W High:** ₹611.45 | **Current Price:** **₹592.7** (**-3.1%** vs. 52W High)
-- **Performance:** 1W: `+2.46%` | 1M: `+3.51%` | 3M: `+19.79%`
-- **Volume Spike:** **1.59x** (Today's Vol: 708,998)
+### ⚡ Anthem Biosciences Limited (ANTHEM)
+- **52W High:** ₹1101.6 | **Current Price:** **₹1075.1** (**-2.4%** vs. 52W High)
+- **Performance:** 1W: `+4.84%` | 1M: `+9.24%` | 3M: `+21.4%`
+- **Volume Spike:** **1.69x** (Today's Vol: 1,945,222)
 - **Key News Triggers Detected:**
   - Breakout alert: Trading near or at 52-Week High on high volume
 
-### ⚡ Kovai Medical Center & Hospital Limited (KOVAI)
-- **52W High:** ₹7454.5 | **Current Price:** **₹7449** (**-0.1%** vs. 52W High)
-- **Performance:** 1W: `+2.8%` | 1M: `+12.21%` | 3M: `+20.92%`
-- **Volume Spike:** **1.58x** (Today's Vol: 10,581)
+### ⚡ Aditya Infotech Limited (CPPLUS)
+- **52W High:** ₹4720.5 | **Current Price:** **₹4720.5** (**+0.0%** vs. 52W High)
+- **Performance:** 1W: `+12.53%` | 1M: `+9.47%` | 3M: `+28.01%`
+- **Volume Spike:** **6.21x** (Today's Vol: 1,495,141)
 - **Key News Triggers Detected:**
   - Breakout alert: Trading near or at 52-Week High on high volume
 
-### ⚡ Sambhv Steel Tubes Limited (SAMBHV)
-- **52W High:** ₹188.09 | **Current Price:** **₹182.1** (**-3.2%** vs. 52W High)
-- **Performance:** 1W: `-0.98%` | 1M: `+4.63%` | 3M: `+15.09%`
-- **Volume Spike:** **1.85x** (Today's Vol: 2,380,662)
+### ⚡ ITC Hotels Limited (ITCHOTELS)
+- **52W High:** ₹204.86 | **Current Price:** **₹199.83** (**-2.5%** vs. 52W High)
+- **Performance:** 1W: `+1.69%` | 1M: `+1.83%` | 3M: `+23.43%`
+- **Volume Spike:** **2.46x** (Today's Vol: 13,440,854)
+- **Key News Triggers Detected:**
+  - Consistent Breakout: Hitting consecutive new highs over the last 3 sessions on volume
+
+### ⚡ Lenskart Solutions Limited (LENSKART)
+- **52W High:** ₹745 | **Current Price:** **₹745** (**+0.0%** vs. 52W High)
+- **Performance:** 1W: `+4.63%` | 1M: `+1.48%` | 3M: `+9.52%`
+- **Volume Spike:** **3.75x** (Today's Vol: 16,546,322)
 - **Key News Triggers Detected:**
   - Breakout alert: Trading near or at 52-Week High on high volume
 
-### ⚡ SEDEMAC Mechatronics Limited (SEDEMAC)
-- **52W High:** ₹3817.6 | **Current Price:** **₹3817.6** (**+0.0%** vs. 52W High)
-- **Performance:** 1W: `+2.91%` | 1M: `+17.19%` | 3M: `+15.21%`
-- **Volume Spike:** **3.73x** (Today's Vol: 493,265)
+### ⚡ Rubicon Research Limited (RUBICON)
+- **52W High:** ₹2191 | **Current Price:** **₹2145.8** (**-2.1%** vs. 52W High)
+- **Performance:** 1W: `+3.19%` | 1M: `+14.79%` | 3M: `+28.02%`
+- **Volume Spike:** **2.8x** (Today's Vol: 662,821)
 - **Key News Triggers Detected:**
   - Breakout alert: Trading near or at 52-Week High on high volume
+
+*...and 1 more 52-Week High Breakout alerts. View them in the Market Screener tab.*
 
 ---
 
